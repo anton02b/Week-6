@@ -34,5 +34,25 @@ public class StringArrayList {
     int size(){
         return songs.size();
     }
+
+    //Aufgabe 3
+    int indexOf(String value){
+        if (value == null){
+            return -1;
+        }
+        return songs.indexOf(value);
+    }
+
+    void clear() {
+        songs.clear();
+    }
+
+    String[] toArray() {
+        return songs.toArray(new String[0]);
+    }
+
+    boolean isEmpty() {
+        return songs.isEmpty();
+    }
 }
 

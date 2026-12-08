@@ -39,6 +39,54 @@ public class StringArrayListTestDrive {
 
         // Test invalid index
         test(null, wrapper.get(10));
+
+
+        //New list for 3
+        StringArrayList indexList = new StringArrayList();
+        indexList.add("Lesen");
+        indexList.add("Testen");
+        indexList.add("Lesen");
+
+        // Test indexOf
+        test(0, indexList.indexOf("Lesen"));
+        test(1, indexList.indexOf("Testen"));
+        test(-1, indexList.indexOf("Abgeben"));
+
+        // Remove first entry
+        indexList.remove(0);
+
+        // Test indexOf after remove
+        test(1, indexList.indexOf("Lesen"));
+
+
+
+        // Test isEmpty
+        StringArrayList list2 = new StringArrayList();
+
+        test(true, list2.isEmpty());
+
+        list2.add("Lesen");
+        list2.add("Testen");
+
+        test(false, list2.isEmpty());
+
+        // Test toArray
+        String[] array = list2.toArray();
+
+        test(2, array.length);
+        test("Lesen", array[0]);
+        test("Testen", array[1]);
+
+        // Test clear
+        list2.clear();
+
+        test(0, list2.size());
+        test(true, list2.isEmpty());
+
+        // Test add after clear
+        test(0, list2.add("Abgeben"));
+        test("Abgeben", list2.get(0));
+
     }
 
     // Test String
@@ -55,6 +103,17 @@ public class StringArrayListTestDrive {
 
     // Test int
     private static void test(int expected, int actual) {
+        String result = "Expected: " + expected + " - Actual: " + actual;
+
+        if (expected == actual) {
+            System.out.println("OK " + result);
+        } else {
+            System.out.println("<> " + result);
+        }
+    }
+
+    // Test boolean
+    private static void test(boolean expected, boolean actual) {
         String result = "Expected: " + expected + " - Actual: " + actual;
 
         if (expected == actual) {
