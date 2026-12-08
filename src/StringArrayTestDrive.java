@@ -5,6 +5,7 @@ public class StringArrayTestDrive {
 
         wrapper.set(0, "A");
         test("A", wrapper.get(0));
+
     }
 
     private static void test(String expected, String actual) {

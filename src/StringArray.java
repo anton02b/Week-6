@@ -3,7 +3,10 @@ public class StringArray {
     String [] songs = new String[10];
 
     String get (int index) {
-        return null;
+        if (index < 0 || index >= songs.length) {
+            return null;
+        } else
+            return songs[index];
     }
 
     void set (int index, String value) {
