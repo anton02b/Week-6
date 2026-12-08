@@ -46,7 +46,6 @@ public class StringArrayTestDrive {
     }
 
         //Method Overloading: Compiler wählt selbst die passende Methode
-
         //test string
     private static void test(String expected, String actual) {
         String result = "Expected: " + expected + " - Actual: " + actual;
