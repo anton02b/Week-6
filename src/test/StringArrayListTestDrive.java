@@ -77,7 +77,6 @@ public class StringArrayListTestDrive {
         test(1, indexList.indexOf("Lesen"));
 
 
-
         // Test isEmpty
         System.out.println();
         System.out.println("isEmpty Test:");
@@ -112,7 +111,6 @@ public class StringArrayListTestDrive {
         System.out.println("add after clear Test:");
         test(0, list2.add("Abgeben"));
         test("Abgeben", list2.get(0));
-
     }
 
     // Test String
