@@ -2,22 +2,53 @@ public class StringArrayTestDrive {
     public static void main(String[] args) {
 
         StringArray wrapper = new StringArray();
+        StringArray wrapper2 = new StringArray();
 
         // test string
+        System.out.println("String Test:");
         wrapper.set(0, "A");
-        test1("A", wrapper.get(0));
+        test("A", wrapper.get(0));
 
         //test null
+        System.out.println("Null Test:");
         wrapper.set(1, null);
-        test1(null, wrapper.get(1));
+        test(null, wrapper.get(1));
 
-        //test zahl
+        //test size
+        System.out.println("Size Test:");
         wrapper.set(2, "C");
-        test1("C", wrapper.get(2));
-        test2(2, wrapper.size());
+        test("C", wrapper.get(2));
+        test(2, wrapper.size());
+
+        //test remove
+        System.out.println("Remove Test:");
+        wrapper.remove(0);
+        test(null, wrapper.get(0));
+        test(1, wrapper.size());
+
+        //test add
+        System.out.println("Add Test:");
+        for (int i = 0; i <= 10; i++) {
+            wrapper2.add("Song " + i);
+        }
+        wrapper2.add("Song 11");
+        wrapper2.add("Song 12");
+        wrapper2.add("Song 13");
+        wrapper2.add("Song 14");
+        wrapper2.add("Song 15");
+        wrapper2.add("Song 16");
+
+
+        //Print wrapper2
+        for (int i = 1; i < wrapper2.size(); i++) {
+            System.out.println(wrapper2.get(i));
+        }
     }
-        //test string
-    private static void test1(String expected, String actual) {
+
+    //Method Overloading: Compiler wählt selbst die passende Methode
+
+    //test string
+    private static void test(String expected, String actual) {
         String result = "Expected: " + expected + " - Actual: " + actual;
         if (expected == null && actual == null || expected.equals(actual)) {
             System.out.println("OK " + result);
@@ -25,8 +56,8 @@ public class StringArrayTestDrive {
             System.out.println("<> " + result);
         }
     }
-        //test int
-    private static void test2(int expected, int actual) {
+    //test int
+    private static void test(int expected, int actual) {
         String result = "Expected: " + expected + " - Actual: " + actual;
         if (expected == actual) {
             System.out.println("OK " + result);
@@ -35,4 +66,3 @@ public class StringArrayTestDrive {
         }
     }
 }
-
