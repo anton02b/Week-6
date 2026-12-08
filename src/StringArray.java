@@ -1,49 +1,40 @@
 public class StringArray {
 
-    String [] songs = new String[10];
+    String[] songs = new String[10];
+    int count = 0;
 
-    String get (int index) {
+    String get(int index) {
         if (index < 0 || index >= songs.length) {
             return null;
-        } else
-            return songs[index];
+        }
+
+        return songs[index];
     }
 
     void set(int index, String value) {
         if (index < 0 || index >= songs.length || value == null) {
             return;
         }
-}
 
-    int size () {
-        return 0;
+        if (songs[index] == null) {
+            count++;
+        }
+
+        songs[index] = value;
     }
 
-    void remove (int index) {
-
+    int size() {
+        return count;
     }
 
+    void remove(int index) {
+        if (index < 0 || index >= songs.length) {
+            return;
+        }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        if (songs[index] != null) {
+            songs[index] = null;
+            count--;
+        }
+    }
 }
