@@ -3,8 +3,42 @@ public class StringArrayListTestDrive {
 
     public static void main(String[] args) {
 
+        // Test empty list
+        StringArrayList wrapper = new StringArrayList();
+        test(0, wrapper.size());
 
+        // Test set on empty list
+        wrapper.set(0, "A");
+        test(0, wrapper.size());
 
+        // Test add
+        test(0, wrapper.add("A"));
+        test(1, wrapper.add("B"));
+        test(2, wrapper.add("C"));
+
+        test(3, wrapper.size());
+        test("A", wrapper.get(0));
+        test("B", wrapper.get(1));
+        test("C", wrapper.get(2));
+
+        // Test remove
+        wrapper.remove(1);
+
+        test(2, wrapper.size());
+        test("A", wrapper.get(0));
+        test("C", wrapper.get(1));
+
+        // Test add after remove
+        test(2, wrapper.add("D"));
+        test(3, wrapper.size());
+        test("D", wrapper.get(2));
+
+        // Test null
+        test(-1, wrapper.add(null));
+        test(3, wrapper.size());
+
+        // Test invalid index
+        test(null, wrapper.get(10));
     }
 
     // Test String
