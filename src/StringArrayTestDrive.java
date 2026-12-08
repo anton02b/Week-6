@@ -5,29 +5,33 @@ public class StringArrayTestDrive {
         StringArray wrapper2 = new StringArray();
 
         // test string
-        System.out.println("String Test:");
+        System.out.println("string Test:");
         wrapper.set(0, "A");
         test("A", wrapper.get(0));
 
         //test null
-        System.out.println("Null Test:");
+        System.out.println();
+        System.out.println("null Test:");
         wrapper.set(1, null);
         test(null, wrapper.get(1));
 
         //test size
-        System.out.println("Size Test:");
+        System.out.println();
+        System.out.println("size Test:");
         wrapper.set(2, "C");
         test("C", wrapper.get(2));
         test(2, wrapper.size());
 
         //test remove
-        System.out.println("Remove Test:");
+        System.out.println();
+        System.out.println("remove Test:");
         wrapper.remove(0);
         test(null, wrapper.get(0));
         test(1, wrapper.size());
 
         //test add
-        System.out.println("Add Test:");
+        System.out.println();
+        System.out.println("add Test:");
         for (int i = 0; i <= 10; i++) {
             wrapper2.add("Song " + i);
         }
