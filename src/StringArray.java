@@ -37,4 +37,23 @@ public class StringArray {
             count--;
         }
     }
+
+    int add(String value) {
+        if (value == null) {
+            return -1;
+        }
+        if (count == songs.length) {
+            int newLength = songs.length + songs.length / 2;
+            String[] newSongs = new String[newLength];
+
+            for (int i = 0; i < songs.length; i++) {
+                newSongs[i] = songs[i];
+            }
+            songs = newSongs;
+        }
+        songs[count] = value;
+        int index = count;
+        count++;
+        return index;
+    }
 }
