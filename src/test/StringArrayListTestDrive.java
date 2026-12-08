@@ -1,3 +1,6 @@
+package test;
+
+import main.StringArrayList;
 
 public class StringArrayListTestDrive {
 
