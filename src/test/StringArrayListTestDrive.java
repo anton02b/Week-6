@@ -54,7 +54,6 @@ public class StringArrayListTestDrive {
         System.out.println("invalid index Test:");
         test(null, wrapper.get(10));
 
-
         //New list for 3
         StringArrayList indexList = new StringArrayList();
         indexList.add("Lesen");
@@ -75,7 +74,6 @@ public class StringArrayListTestDrive {
         System.out.println();
         System.out.println("indexOf after remove Test:");
         test(1, indexList.indexOf("Lesen"));
-
 
         // Test isEmpty
         System.out.println();

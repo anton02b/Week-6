@@ -1,6 +1,7 @@
 package main;
 
 import java.util.ArrayList;
+
 // ohne import:
 // java: cannot find symbol
 //  symbol:   class ArrayList
@@ -25,6 +26,7 @@ public class StringArrayList {
         }
         return songs.get(index);
     }
+
     public void set (int index, String value){
         if (index < 0 || index >= songs.size() || value == null){
             return;
@@ -32,12 +34,14 @@ public class StringArrayList {
 
         songs.set(index, value);
     }
+
     public void remove(int index){
         if (index < 0 || index >= songs.size()){
             return;
         }
         songs.remove(index);
     }
+
     public int size(){
         return songs.size();
     }
