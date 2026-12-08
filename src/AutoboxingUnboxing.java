@@ -21,7 +21,7 @@ public class AutoboxingUnboxing {
         int result = entry;
 
         // Das Ergebnis ausgeben
-        System.out.println(result);
+        System.out.println("Ergebnis: " + result);
     }
 }
 
