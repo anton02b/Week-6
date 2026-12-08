@@ -38,7 +38,7 @@ public class StringArray {
         }
     }
 
-    int add (String value) {
+    int add(String value) {
         if (value == null) {
             return -1;
         }
@@ -52,7 +52,6 @@ public class StringArray {
             songs = newSongs;
         }
         songs[count] = value;
-
         int index = count;
         count++;
         return index;
