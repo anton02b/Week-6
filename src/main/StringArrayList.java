@@ -1,58 +1,68 @@
+package main;
+
 import java.util.ArrayList;
+
+// ohne import:
+// java: cannot find symbol
+//  symbol:   class ArrayList
+//  location: class main.StringArrayList
+// Kann die Klasse ArrayList nicht im Paket finden
 
 public class StringArrayList {
 
     ArrayList<String> songs = new ArrayList<String>();
 
-    int add (String value){
+    public int add (String value){
         if (value == null){
-            return -1;
+            return - 1;
         }
         songs.add(value);
         return songs.size() - 1;
     }
 
-    String get (int index){
+    public String get (int index){
         if  (index < 0 || index >= songs.size()){
             return null;
         }
         return songs.get(index);
     }
-    void set (int index, String value){
+
+    public void set (int index, String value){
         if (index < 0 || index >= songs.size() || value == null){
             return;
         }
 
         songs.set(index, value);
     }
-    void remove(int index){
+
+    public void remove(int index){
         if (index < 0 || index >= songs.size()){
             return;
         }
         songs.remove(index);
     }
-    int size(){
-        return songs.size();
+
+    public int size(){
+        return songs.size(); //arraylist does the count
     }
 
     //Aufgabe 3
-    int indexOf(String value){
+    public int indexOf(String value){
         if (value == null){
             return -1;
         }
         return songs.indexOf(value);
     }
 
-    void clear() {
+    public void clear() {
         songs.clear();
     }
 
-    String[] toArray() {
-        return songs.toArray(new String[0]);
+    public String[] toArray() {
+        return songs.toArray(new String[0]); //we need to write new String[0] else the it returns a Object[]
     }
 
-    boolean isEmpty() {
+    public boolean isEmpty() {
         return songs.isEmpty();
     }
 }
-

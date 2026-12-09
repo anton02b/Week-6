@@ -38,22 +38,37 @@ public class StringArray {
         }
     }
 
-    int add(String value) {
+    public int add(String value) {
+
         if (value == null) {
             return -1;
         }
+
         if (count == songs.length) {
+
             int newLength = songs.length + songs.length / 2;
             String[] newSongs = new String[newLength];
 
             for (int i = 0; i < songs.length; i++) {
                 newSongs[i] = songs[i];
             }
+
             songs = newSongs;
         }
-        songs[count] = value;
-        int index = count;
-        count++;
-        return index;
+
+
+        //searching for the first empty index (else the array will have gaps)
+        for (int i = 0; i < songs.length; i++) {
+
+            if (songs[i] == null) {
+
+                songs[i] = value;
+                count++;
+
+                return i;
+            }
+        }
+
+        return -1;
     }
 }

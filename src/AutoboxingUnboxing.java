@@ -5,6 +5,8 @@ public class AutoboxingUnboxing {
 
     public static void main(String[] args) {
 
+        //arraylist darf kein primitive int haben muss Integer sein
+
         // Eine ArrayList für Integer-Werte erstellen
         ArrayList<Integer> numbers = new ArrayList<>();
 
@@ -21,7 +23,6 @@ public class AutoboxingUnboxing {
         int result = entry;
 
         // Das Ergebnis ausgeben
-        System.out.println(result);
+        System.out.println("Ergebnis: " + result);
     }
 }
-
